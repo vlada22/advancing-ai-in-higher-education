@@ -1,0 +1,141 @@
+# --- .NET / C# Ignore Patterns ---
+# Ignore Visual Studio temporary files, build results, and
+# build directories.
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+.vscode/
+node_modules/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Auto-generated files
+*.pidb
+*.svclog
+*.scc
+
+# Visual Studio Code workspace settings
+.vscode/
+*.code-workspace
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# Folder config file
+Desktop.ini
+
+# Recycle Bin used on file shares
+$RECYCLE.BIN/
+
+# Mac OS X folder attributes
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# --- Python Ignore Patterns ---
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+bin/
+Include/
+Lib/
+lib/
+Scripts/
+share/
+pyvenv.cfg
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Distribution files
+dist/
+build/
+*.egg-info/
+eggs/
+*.egg
+*.wheel
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage results
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+test-results/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+*.iml
+workspace.xml
+.idea/*
+*.pyc
+
+# VS Code settings
+.vscode/
+.settings/
+
+# --- General ---
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# IDE-specific files
+.vscode/
+.idea/
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Poetry
+poetry.lock

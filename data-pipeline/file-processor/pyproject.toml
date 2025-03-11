@@ -1,0 +1,19 @@
+[tool.poetry]
+name = "file-processor"
+version = "0.1.0"
+description = ""
+authors = ["Vlatko <vlatkon2007@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+shared-infrastructure = { path = "../../application/shared-infrastructure", develop = true }
+pymupdf = "^1.24.13"
+pillow = "^11.0.0"
+argparse = "^1.4.0"
+google-generativeai = "^0.8.3"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

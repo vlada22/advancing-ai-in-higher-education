@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "knowledge-graph-service"
+version = "0.1.0"
+description = ""
+authors = ["Vlatko <vlatkon2007@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+shared-service = { path = "../shared-service", develop = true }
+neo4j = "^5.24.0"
+langchain-neo4j = "^0.1.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

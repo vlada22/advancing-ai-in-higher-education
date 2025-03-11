@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "ingestion-service"
+version = "0.1.0"
+description = ""
+authors = ["Vlatko <vlatkon2007@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.13"
+bytewax = "^0.21.0"
+shared-service = { path = "../shared-service", develop = true }
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
